@@ -1,0 +1,11 @@
+private/
+tools/
+backups/
+server/
+servers/
+.gradle/
+build/
+run/
+.DS_Store
+.idea/
+.claude/

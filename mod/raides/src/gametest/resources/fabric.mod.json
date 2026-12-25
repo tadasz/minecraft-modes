@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "raides-test",
+	"version": "1.0.0",
+	"name": "Raidziu ratas testai",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"lt.musumod.raides.test.RaidesGameTest"
+		]
+	},
+	"depends": {
+		"raides": "*"
+	}
+}

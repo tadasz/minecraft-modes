@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "jura-test",
+	"version": "1.0.0",
+	"name": "Juros parkas testai",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"lt.musumod.jura.test.JuraGameTest"
+		]
+	},
+	"depends": {
+		"jura": "*"
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "raides",
+	"version": "${version}",
+	"name": "Raidziu ratas",
+	"authors": [
+		"Mes"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lt.musumod.raides.RaidesMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"schemaVersion": 1,
+	"id": "musumod-test",
+	"version": "1.0.0",
+	"name": "Musu Mod testai",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["lt.musumod.test.MusuModGameTest"]
+	},
+	"depends": { "musumod": "*" }
+}

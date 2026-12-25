@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "ldk-test",
+	"version": "1.0.0",
+	"name": "LDK ir grybavimas testai",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"lt.musumod.ldk.test.LdkGameTest"
+		]
+	},
+	"depends": {
+		"ldk": "*"
+	}
+}

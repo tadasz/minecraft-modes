@@ -1,0 +1,2 @@
+# Modrinth modai siam serveriui: projektas=versija
+fabric-api=0.170.0+26.3

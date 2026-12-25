@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "musumod",
+	"version": "${version}",
+	"name": "Musu Mod",
+	"description": "Musu serverio modas",
+	"authors": ["Mes"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["lt.musumod.MusuMod"],
+		"client": ["lt.musumod.client.MusuModClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

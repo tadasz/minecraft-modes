@@ -1,0 +1,12 @@
+motd=Musu serveris
+server-port=25565
+online-mode=true
+white-list=true
+enforce-whitelist=true
+max-players=10
+difficulty=normal
+gamemode=survival
+view-distance=10
+simulation-distance=8
+spawn-protection=0
+enable-rcon=false

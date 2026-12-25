@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "ispanu-test",
+	"version": "1.0.0",
+	"name": "Ispanu kalba testai",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"lt.musumod.ispanu.test.IspanuGameTest"
+		]
+	},
+	"depends": {
+		"ispanu": "*"
+	}
+}

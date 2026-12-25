@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "ispanu",
+	"version": "${version}",
+	"name": "Ispanu kalba",
+	"authors": [
+		"Mes"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lt.musumod.ispanu.IspanuMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
