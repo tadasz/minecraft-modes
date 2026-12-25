@@ -1,1 +1,5 @@
 // Tik "raides" rezimo papildomos priklausomybes. Bendri nustatymai: mod/build.gradle
+loom {
+	// Prieiga prie dvieju Minecraft vidiniu metodu: chunko issaugojimas ir sviesos uzduotys
+	accessWidenerPath = file('src/main/resources/raides.classtweaker')
+}

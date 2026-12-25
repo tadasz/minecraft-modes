@@ -13,6 +13,10 @@
 			"lt.musumod.raides.RaidesMod"
 		]
 	},
+	"mixins": [
+		"raides.mixins.json"
+	],
+	"accessWidener": "raides.classtweaker",
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",

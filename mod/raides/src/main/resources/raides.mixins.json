@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "lt.musumod.raides.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BlockAttachedEntityMixin",
+		"BlockStateBaseMixin",
+		"CollectingNeighborUpdaterMixin",
+		"FlowingFluidMixin",
+		"LiquidBlockMixin",
+		"PistonBaseBlockMixin",
+		"ServerLevelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
