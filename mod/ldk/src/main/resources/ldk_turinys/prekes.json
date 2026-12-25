@@ -1,0 +1,42 @@
+[
+  {
+    "daiktas": "minecraft:bread",
+    "kiekis": 2,
+    "kaina": 1
+  },
+  {
+    "daiktas": "minecraft:torch",
+    "kiekis": 8,
+    "kaina": 2
+  },
+  {
+    "daiktas": "ldk:gamtininko_knyga",
+    "kiekis": 1,
+    "kaina": 2
+  },
+  {
+    "daiktas": "minecraft:bundle",
+    "kiekis": 1,
+    "kaina": 4
+  },
+  {
+    "daiktas": "minecraft:iron_axe",
+    "kiekis": 1,
+    "kaina": 6
+  },
+  {
+    "daiktas": "minecraft:iron_pickaxe",
+    "kiekis": 1,
+    "kaina": 8
+  },
+  {
+    "daiktas": "minecraft:shield",
+    "kiekis": 1,
+    "kaina": 10
+  },
+  {
+    "daiktas": "minecraft:saddle",
+    "kiekis": 1,
+    "kaina": 12
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mindaugas",
+    "vardas": "Mindaugas",
+    "titulas": "Lietuvos karalius",
+    "x": 7,
+    "z": -5,
+    "kryptis": 0,
+    "lentele": {
+      "x": 6,
+      "z": -5,
+      "posukis": 0,
+      "eilutes": [
+        "1. Mindaugas",
+        "karūnuotas",
+        "Lietuvos",
+        "karaliumi 1253 m."
+      ]
+    }
+  },
+  {
+    "id": "gediminas",
+    "vardas": "Gediminas",
+    "titulas": "Lietuvos didysis kunigaikštis",
+    "x": -7,
+    "z": -5,
+    "kryptis": 0,
+    "lentele": {
+      "x": -6,
+      "z": -5,
+      "posukis": 0,
+      "eilutes": [
+        "2. Gediminas",
+        "Vilnius",
+        "paminėtas",
+        "1323 m."
+      ]
+    }
+  },
+  {
+    "id": "vytautas",
+    "vardas": "Vytautas Didysis",
+    "titulas": "Lietuvos didysis kunigaikštis",
+    "x": -7,
+    "z": 3,
+    "kryptis": 270,
+    "lentele": {
+      "x": -7,
+      "z": 2,
+      "posukis": 12,
+      "eilutes": [
+        "3. Vytautas",
+        "Astravos",
+        "sutartis",
+        "1392 m."
+      ]
+    }
+  },
+  {
+    "id": "jogaila",
+    "vardas": "Jogaila",
+    "titulas": "Lenkijos karalius",
+    "x": 0,
+    "z": -10,
+    "kryptis": 0,
+    "lentele": {
+      "x": 1,
+      "z": -10,
+      "posukis": 0,
+      "eilutes": [
+        "4. Jogaila",
+        "Žalgirio",
+        "mūšis",
+        "1410 m."
+      ]
+    }
+  },
+  {
+    "id": "prekeive",
+    "vardas": "Ona",
+    "titulas": "Turgaus prekeivė (išgalvota)",
+    "x": 9,
+    "z": 5,
+    "kryptis": 90,
+    "prekiauja": true,
+    "lentele": {
+      "x": 6,
+      "z": 3,
+      "posukis": 4,
+      "eilutes": [
+        "Turgus",
+        "Perku grybus",
+        "ir uogas",
+        "(ne musmires!)"
+      ]
+    }
+  }
+]

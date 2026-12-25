@@ -1,1 +1,16 @@
 // Tik "ldk" rezimo papildomos priklausomybes. Bendri nustatymai: mod/build.gradle
+repositories {
+	maven {
+		name = 'Nucleoid'
+		url = 'https://maven.nucleoid.xyz'
+		content { includeGroup 'eu.pb4' }
+	}
+}
+
+// Polymer: nauji daiktai ir blokai iprastiems (vanilla) klientams. Serveryje - is server-mods.txt, versija turi sutapti
+def polymer = '0.18.8+26.3'
+dependencies {
+	['polymer-common', 'polymer-core', 'polymer-blocks', 'polymer-resource-pack', 'polymer-autohost', 'polymer-networking', 'polymer-virtual-entity', 'polymer-reg-sync-manipulator', 'polymer-resource-pack-extras'].each {
+		implementation "eu.pb4:${it}:${polymer}"
+	}
+}

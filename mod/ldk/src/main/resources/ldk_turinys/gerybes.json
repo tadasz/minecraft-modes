@@ -1,0 +1,157 @@
+[
+  {
+    "id": "baravykas",
+    "pavadinimas": "Baravykas",
+    "lotyniskai": "Boletus edulis",
+    "uoga": false,
+    "nuodingumas": 0,
+    "uz_grasi": 2,
+    "derlius": [
+      1,
+      1
+    ],
+    "svoris": 8,
+    "aprasymas": "Storakotis, ruda kepurėle. Auga miškuose šalia eglių, pušų, ąžuolų ir beržų.",
+    "biomai": [
+      "#minecraft:is_forest",
+      "#minecraft:is_taiga"
+    ]
+  },
+  {
+    "id": "voveraite",
+    "pavadinimas": "Voveraitė",
+    "lotyniskai": "Cantharellus cibarius",
+    "uoga": false,
+    "nuodingumas": 0,
+    "uz_grasi": 4,
+    "derlius": [
+      2,
+      3
+    ],
+    "svoris": 10,
+    "aprasymas": "Geltona, piltuvėlio formos. Dažnai auga būreliais.",
+    "biomai": [
+      "#minecraft:is_forest",
+      "#minecraft:is_taiga"
+    ]
+  },
+  {
+    "id": "raudonvirsis",
+    "pavadinimas": "Raudonviršis",
+    "lotyniskai": "Leccinum aurantiacum",
+    "uoga": false,
+    "nuodingumas": 0,
+    "uz_grasi": 3,
+    "derlius": [
+      1,
+      1
+    ],
+    "svoris": 8,
+    "aprasymas": "Oranžinė kepurėlė, kotas su tamsiais žvyneliais. Dažnas po drebulėmis.",
+    "biomai": [
+      "minecraft:forest",
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:dappled_forest",
+      "minecraft:flower_forest",
+      "minecraft:windswept_forest"
+    ]
+  },
+  {
+    "id": "raudonoji_musmire",
+    "pavadinimas": "Raudonoji musmirė",
+    "lotyniskai": "Amanita muscaria",
+    "uoga": false,
+    "nuodingumas": 1,
+    "uz_grasi": 0,
+    "derlius": [
+      1,
+      1
+    ],
+    "svoris": 7,
+    "aprasymas": "Raudona kepurėlė su baltais lopinėliais. Nuodinga!",
+    "biomai": [
+      "#minecraft:is_forest",
+      "#minecraft:is_taiga"
+    ]
+  },
+  {
+    "id": "zalsvoji_musmire",
+    "pavadinimas": "Žalsvoji musmirė",
+    "lotyniskai": "Amanita phalloides",
+    "uoga": false,
+    "nuodingumas": 2,
+    "uz_grasi": 0,
+    "derlius": [
+      1,
+      1
+    ],
+    "svoris": 4,
+    "aprasymas": "Žalsva kepurėlė, žiedas ant koto ir maišelis prie pagrindo. Tikrovėje mirtinai nuodinga!",
+    "biomai": [
+      "minecraft:forest",
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:dappled_forest",
+      "minecraft:flower_forest",
+      "minecraft:dark_forest"
+    ]
+  },
+  {
+    "id": "melyne",
+    "pavadinimas": "Mėlynės",
+    "lotyniskai": "Vaccinium myrtillus",
+    "uoga": true,
+    "nuodingumas": 0,
+    "uz_grasi": 6,
+    "derlius": [
+      2,
+      4
+    ],
+    "svoris": 10,
+    "aprasymas": "Tamsiai mėlynos uogos ant žemų krūmelių, mėgsta spygliuočių miškus.",
+    "biomai": [
+      "#minecraft:is_forest",
+      "#minecraft:is_taiga"
+    ]
+  },
+  {
+    "id": "brukne",
+    "pavadinimas": "Bruknės",
+    "lotyniskai": "Vaccinium vitis-idaea",
+    "uoga": true,
+    "nuodingumas": 0,
+    "uz_grasi": 6,
+    "derlius": [
+      2,
+      4
+    ],
+    "svoris": 9,
+    "aprasymas": "Raudonos rūgščios uogos. Lapeliai lieka žali ir žiemą.",
+    "biomai": [
+      "#minecraft:is_taiga",
+      "minecraft:grove",
+      "minecraft:windswept_forest",
+      "minecraft:old_growth_birch_forest"
+    ]
+  },
+  {
+    "id": "spanguole",
+    "pavadinimas": "Spanguolės",
+    "lotyniskai": "Vaccinium oxycoccos",
+    "uoga": true,
+    "nuodingumas": 0,
+    "uz_grasi": 4,
+    "derlius": [
+      2,
+      4
+    ],
+    "svoris": 10,
+    "aprasymas": "Rūgščios pelkių uogos. Ieškok pelkėse.",
+    "biomai": [
+      "minecraft:swamp",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:old_growth_spruce_taiga"
+    ]
+  }
+]

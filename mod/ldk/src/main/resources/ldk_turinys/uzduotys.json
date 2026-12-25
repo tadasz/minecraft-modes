@@ -1,0 +1,117 @@
+[
+  {
+    "id": "mindaugas",
+    "veikejas": "mindaugas",
+    "pasakojimas": "Aš – Mindaugas. 1251 metais priėmiau krikštą, o 1253-iaisiais, remiant popiežiui Inocentui IV, buvau karūnuotas Lietuvos karaliumi. Kartu karūnuota ir mano žmona Morta.",
+    "priedas": "Metraštininkas priduria: Mindaugas buvo pirmasis ir vienintelis karūnuotas Lietuvos karalius. 1263 metais jį nužudė sąmokslininkai.",
+    "darbas": {
+      "tekstas": "Karūnavimo puotai trūksta grybų. Atnešk 3 baravykus.",
+      "tipas": "atnesk",
+      "kas": [
+        "baravykas"
+      ],
+      "kiek": 3
+    },
+    "klausimas": "Kuriais metais Mindaugas buvo karūnuotas Lietuvos karaliumi?",
+    "atsakymai": [
+      "1219 metais",
+      "1253 metais",
+      "1410 metais"
+    ],
+    "teisingas": 2,
+    "uzuomina": "1251 metais buvo krikštas, o karūna – po dvejų metų.",
+    "patvirtinimas": "Taip! Mindaugas karūnuotas 1253 metais.",
+    "grasiai": 6,
+    "dovana": {
+      "daiktas": "minecraft:golden_helmet",
+      "pavadinimas": "Mindaugo karūnos kopija"
+    }
+  },
+  {
+    "id": "gediminas",
+    "veikejas": "gediminas",
+    "pasakojimas": "Aš – Gediminas, Lietuvos didysis kunigaikštis. Lietuvą valdžiau 1316–1341 metais. Savo laiškuose į Lietuvą kviečiau pirklius, amatininkus ir žemdirbius. 1323 metų sausio 25-osios laiške pirmą kartą rašytiniuose šaltiniuose paminėtas Vilnius.",
+    "priedas": "LEGENDA (ne istorinis faktas): pasakojama, kad Gediminas susapnavo geležinį vilką, o žynys Lizdeika sapną išaiškino kaip ženklą čia įkurti sostinę.",
+    "darbas": {
+      "tekstas": "Miestui reikia prekybos. Turguje parduok gėrybių ir iš viso uždirbk 6 grašius.",
+      "tipas": "uzdirbk",
+      "kiek": 6
+    },
+    "klausimas": "Iš ko tikrai žinome, kad 1323 metais Vilnius jau buvo?",
+    "atsakymai": [
+      "Iš Gedimino laiško",
+      "Iš sapno apie geležinį vilką",
+      "Iš Torunės taikos sutarties"
+    ],
+    "teisingas": 1,
+    "uzuomina": "Sapnas – legenda, o Torunės taika sudaryta tik 1411 metais. Ieškok to meto rašytinio šaltinio.",
+    "patvirtinimas": "Taip! Vilnius pirmą kartą paminėtas 1323 metų Gedimino laiške.",
+    "grasiai": 8,
+    "dovana": {
+      "knyga": {
+        "pavadinimas": "Apie Gedimino laiškus",
+        "autorius": "Metraštininkas",
+        "puslapiai": [
+          "Gedimino laiškai rašyti lotynų kalba. Jie skirti popiežiui, Vakarų Europos miestams ir vienuoliams.\n\nIšliko šešių laiškų nuorašai.",
+          "1323 metų sausio 25 dienos laiške minimos Vilniuje jau esančios dvi katalikų bažnyčios.\n\nTai pirmasis Vilniaus vardo paminėjimas istorijos šaltiniuose.",
+          "Pasakojimas apie geležinį vilką yra legenda. Laiškai – istorijos šaltinis.\n\n(Tai santrauka, ne laiško vertimas.)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "vytautas",
+    "veikejas": "vytautas",
+    "pasakojimas": "Aš – Vytautas, Kęstučio ir Birutės sūnus. 1392 metais Astravos sutartimi atgavau Trakų kunigaikštystę ir gavau valdyti Vilnių. Užbaigiau ir Trakų Salos pilį Galvės ežere.",
+    "priedas": "Metraštininkas priduria: 1430 metais Vytautas turėjo būti karūnuotas, bet karūną pakeliui pagrobė, ir karaliumi jis netapo. Tų pačių metų spalį mirė Trakuose.",
+    "darbas": {
+      "tekstas": "Valdovas turi pažinti savo kraštą. Rask 5 skirtingas miško gėrybes (tinka ir nuodingos – tik jų nevalgyk!).",
+      "tipas": "rask_rusiu",
+      "kiek": 5
+    },
+    "klausimas": "Kokia sutartimi 1392 metais Vytautas atgavo Trakų kunigaikštystę?",
+    "atsakymai": [
+      "Torunės taika",
+      "Salyno sutartimi",
+      "Astravos sutartimi"
+    ],
+    "teisingas": 3,
+    "uzuomina": "Torunės taika – 1411 metų, Salyno sutartis – 1398 metų. Ieškok ankstesnės.",
+    "patvirtinimas": "Taip! Tai 1392 metų Astravos sutartis.",
+    "grasiai": 10,
+    "dovana": {
+      "daiktas": "minecraft:shield",
+      "pavadinimas": "Trakų sargybinio skydas"
+    }
+  },
+  {
+    "id": "zalgiris",
+    "veikejas": "jogaila",
+    "pasakojimas": "Aš – Jogaila, Lenkijos karalius ir Vytauto pusbrolis. 1410 metų liepos 15 dieną prie Žalgirio kartu su Vytautu stojome prieš Vokiečių ordiną – kryžiuočius. Lietuvos Didžiosios Kunigaikštystės kariuomenei vadovavo Vytautas.",
+    "priedas": "Metraštininkas priduria: dalis lietuvių pasitraukė, persekiojantys riteriai išardė savo rikiuotę, o sugrįžę lietuviai smogė jiems iš sparno. Žuvo ordino didysis magistras Ulrichas von Jungingenas. 1411 metais Torunės taika Lietuvai grąžino Žemaitiją – iki Vytauto ir Jogailos gyvos galvos.",
+    "darbas": {
+      "tekstas": "Kariuomenei reikia atsargų. Atnešk 10 bet kokių uogų.",
+      "tipas": "atnesk",
+      "kas": [
+        "melyne",
+        "brukne",
+        "spanguole"
+      ],
+      "kiek": 10
+    },
+    "klausimas": "Kas 1410 metais Žalgirio mūšyje kartu nugalėjo Vokiečių ordiną?",
+    "atsakymai": [
+      "Lietuva ir Livonijos ordinas",
+      "Lietuvos Didžioji Kunigaikštystė ir Lenkija",
+      "Vien Lenkija"
+    ],
+    "teisingas": 2,
+    "uzuomina": "Prisimink, kas mūšyje kovojo išvien: du pusbroliai, dvi valstybės.",
+    "patvirtinimas": "Taip! Žalgirio mūšį laimėjo jungtinė LDK ir Lenkijos kariuomenė.",
+    "grasiai": 12,
+    "dovana": {
+      "daiktas": "minecraft:diamond_sword",
+      "pavadinimas": "Žalgirio kalavijas"
+    }
+  }
+]
