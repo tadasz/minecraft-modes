@@ -61,7 +61,7 @@ Pasirinkta GeckoLib: dinozaurai yra režimo esmė, žaidėjai įspėti, kad modo
 - Keičiami skaičiai (gyvybės, žala, greitis, alkis, bangos, DNR tikimybės) – `JuraSettings.java`, spalvos – `COLORS` faile `generate_assets.py`.
 - Kliento kodas tik `src/client`; serveris paleidžiamas be jo. Priklausomybė GeckoLib yra ir `build.gradle`, ir `server-mods.txt` – versijos turi sutapti.
 - `game/HuntDirector` – bangos, laikas, judesio sekimas; `entity/Dinosaur` – alkis ir pavojingumas; `entity/Enclosure` – ar aptverta; `game/ParkStation` – stotis (statoma vieną kartą naujame pasaulyje).
-- Modeliai, tekstūros, animacijos ir garsai originalūs, sugeneruoti `mod/jura/assets-src/generate_assets.py` (CC0-1.0, `mod/LICENSE`). Išorinių išteklių nėra. Rankinius pakeitimus sugeneruotuose failuose generatorius perrašytų.
+- Modeliai, tekstūros, animacijos ir garsai originalūs, sugeneruoti `mod/jura/assets-src/generate_assets.py` (licencija – kaip viso projekto, žr. README). Išorinių išteklių nėra. Rankinius pakeitimus sugeneruotuose failuose generatorius perrašytų.
 - `en_us.json` tyčia lietuviškas: angliškas klientas kitaip matytų vertimo raktus.
 - Modelių apžiūra tikrame kliente: `scripts/gradle.sh :jura:runClientCheck -x downloadAssets`. Trumpam atidaro langą, nuotraukos – `mod/jura/build/run/clientCheck/screenshots`. `:jura:build` jos neleidžia.
 

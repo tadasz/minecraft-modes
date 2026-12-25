@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sukuria visus "Juros parko" modelius, tekstūras, animacijas ir garsų WAV failus.
 
-Viskas originalu ir sugeneruota šiuo failu (CC0-1.0, žr. mod/LICENSE); jokių išorinių šaltinių.
+Viskas originalu ir sugeneruota šiuo failu (licencija – kaip viso projekto, žr. README); jokių išorinių šaltinių.
 Paleidimas: python3 mod/jura/assets-src/generate_assets.py [aplankas WAV failams]
 Užtenka standartinės Python bibliotekos.
 """
