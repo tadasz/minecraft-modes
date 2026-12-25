@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:multi_action",
+	"title": "Ispanų kalba",
+	"pause": false,
+	"columns": 1,
+	"actions": [
+		{ "label": "Mano žodžių knyga", "width": 200, "action": { "type": "minecraft:run_command", "command": "zodziai" } },
+		{ "label": "Paklausk manęs žodžio", "width": 200, "action": { "type": "minecraft:run_command", "command": "klausk" } }
+	]
+}

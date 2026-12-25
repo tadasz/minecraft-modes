@@ -6,7 +6,9 @@
 	"environment": "*",
 	"entrypoints": {
 		"fabric-gametest": [
-			"lt.musumod.ispanu.test.IspanuGameTest"
+			"lt.musumod.ispanu.test.IspanuGameTest",
+			"lt.musumod.ispanu.test.LearningTest",
+			"lt.musumod.ispanu.test.PlayTest"
 		]
 	},
 	"depends": {

@@ -1,0 +1,42 @@
+# MOKYKLOS ŽODŽIAI (pavyzdys)
+#
+# Vienas žodis – viena eilutė:   ispaniškai = lietuviškai
+# Jei žinai artikelį, rašyk ir jį:   la hermana = sesuo
+# Kelis tinkamus atsakymus skirk pasviruoju brūkšniu:   el móvil / el celular = mobilusis telefonas
+# Eilutės, prasidedančios #, yra pastabos.
+#
+# Pakeitęs failą išsaugok ir serveryje parašyk komandą:   /ispanu perkrauti
+# Žemiau tik pavyzdžiai. Drąsiai keisk juos savais savo serverio aplanke: ten esantis failas į git nepatenka.
+
+# Šeima
+la madre / la mamá = mama
+el padre / el papá = tėtis
+el hermano = brolis
+la hermana = sesuo
+el abuelo = senelis
+la abuela = močiutė
+el amigo = draugas
+la amiga = draugė
+
+# Mokykla
+la escuela / el colegio = mokykla
+el profesor / el maestro = mokytojas
+la clase = klasė, pamoka
+la mochila = kuprinė
+el cuaderno = sąsiuvinis
+el lápiz = pieštukas
+la silla = kėdė
+
+# Pasisveikinimai
+hola = labas
+adiós = viso gero
+gracias = ačiū
+por favor = prašau
+
+# Spalvos
+rojo = raudonas
+azul = mėlynas
+verde = žalias
+amarillo = geltonas
+blanco = baltas
+negro = juodas

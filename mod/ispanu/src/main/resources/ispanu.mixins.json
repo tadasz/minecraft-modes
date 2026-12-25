@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "lt.musumod.ispanu.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BlockItemMixin",
+		"FallingBlockEntityMixin",
+		"LivingEntityMixin",
+		"PistonBaseBlockMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

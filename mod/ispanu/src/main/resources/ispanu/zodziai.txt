@@ -1,0 +1,140 @@
+# Pasaulio žodžiai: daiktai, kuriuos žaidėjas mato arba laiko rankoje.
+#
+# artikelis | ispaniškai | lietuviškai | kiti priimami žodžiai (per kablelį) | Minecraft taikiniai
+#
+# Artikelis „el (f)“ – moteriškosios giminės žodis, kuris vienaskaitoje vartojamas su „el“ (el agua, bet las aguas).
+# Taikiniai:
+#   kasti:X        blokas, kurio grobis padidinamas
+#   matyti:X       blokas, kurį tik pamatai (už žodį – patirties taškai)
+#   gyvunas:X      gyvūnas, kurio grobis padidinamas
+#   sutikti:X      gyvūnas ar žmogus, už kurį – tik patirties taškai
+#   prijaukintas:X prijaukintas gyvūnas
+#   priesas:X      priešas: sustingsta, o tavo ginklas prieš jį sustiprėja
+#   laikyti:X      daiktas rankoje
+#   -              taikinio nėra, žodis tik klausiamas
+# #X reiškia Minecraft žymą (tag).
+
+# --- Gamta ---
+el | árbol | medis | | kasti:#logs
+la | hoja | lapas | | kasti:#leaves
+la | flor | gėlė | | kasti:#small_flowers
+la | hierba | žolė | césped, pasto | kasti:short_grass, kasti:tall_grass, kasti:fern
+la | tierra | žemė | suelo | kasti:dirt, kasti:grass_block, kasti:coarse_dirt, kasti:podzol
+la | piedra | akmuo | roca | kasti:stone, kasti:cobblestone, kasti:granite, kasti:diorite, kasti:andesite, kasti:deepslate, kasti:mossy_cobblestone
+la | arena | smėlis | | kasti:sand, kasti:red_sand
+el (f) | agua | vanduo | | matyti:water
+el | fuego | ugnis | | matyti:fire, matyti:campfire, matyti:soul_fire
+el | hielo | ledas | | matyti:ice, matyti:packed_ice, matyti:blue_ice
+la | nieve | sniegas | | kasti:snow, kasti:snow_block
+el | carbón | anglis | | kasti:coal_ore, kasti:deepslate_coal_ore
+el | hierro | geležis | | kasti:iron_ore, kasti:deepslate_iron_ore
+el | cobre | varis | | kasti:copper_ore, kasti:deepslate_copper_ore
+el | oro | auksas | | kasti:gold_ore, kasti:deepslate_gold_ore, kasti:nether_gold_ore
+el | diamante | deimantas | | kasti:diamond_ore, kasti:deepslate_diamond_ore
+la | esmeralda | smaragdas | | kasti:emerald_ore, kasti:deepslate_emerald_ore
+la | seta | grybas | hongo, champiñón | kasti:brown_mushroom, kasti:red_mushroom
+el | cactus | kaktusas | cacto | kasti:cactus
+el | bambú | bambukas | | kasti:bamboo
+el | trigo | kviečiai | | kasti:wheat
+la | zanahoria | morka | | kasti:carrots, laikyti:carrot
+la | patata | bulvė | papa | kasti:potatoes, laikyti:potato, laikyti:baked_potato
+la | calabaza | moliūgas | | kasti:pumpkin
+la | sandía | arbūzas | | kasti:melon, laikyti:melon_slice
+la | semilla | sėkla | | laikyti:wheat_seeds, laikyti:pumpkin_seeds, laikyti:melon_seeds
+el | sol | saulė | | -
+la | luna | mėnulis | | -
+la | estrella | žvaigždė | | -
+el | cielo | dangus | | -
+la | lluvia | lietus | | -
+
+# --- Namai ---
+la | madera | mediena | | kasti:#planks
+el | ladrillo | plyta | | matyti:bricks, laikyti:brick
+el | cristal | stiklas | vidrio | matyti:glass
+la | ventana | langas | | matyti:glass_pane
+la | lana | vilna | | matyti:#wool
+la | alfombra | kilimas | | matyti:#wool_carpets
+la | mesa | stalas | | matyti:crafting_table
+la | cama | lova | | matyti:#beds
+la | puerta | durys | | matyti:#doors
+la | escalera | laiptai | escaleras | matyti:#stairs, matyti:ladder
+el | horno | krosnis | | matyti:furnace
+la | caja | dėžė | cofre | matyti:chest, matyti:barrel
+la | lámpara | lempa | farol | matyti:lantern, matyti:redstone_lamp
+la | vela | žvakė | | matyti:#candles
+la | valla | tvora | cerca | matyti:#fences
+
+# --- Gyvūnai ---
+la | vaca | karvė | | gyvunas:cow, gyvunas:mooshroom
+el | cerdo | kiaulė | puerco, cochino, chancho | gyvunas:pig
+la | oveja | avis | | gyvunas:sheep
+la | gallina | višta | | gyvunas:chicken
+el | conejo | triušis | | gyvunas:rabbit
+el | pez | žuvis (gyva) | | gyvunas:cod, gyvunas:salmon, gyvunas:tropical_fish
+el | calamar | kalmaras | | gyvunas:squid
+la | tortuga | vėžlys | | sutikti:turtle
+el | caballo | arklys | | sutikti:horse
+el | burro | asilas | asno | sutikti:donkey
+el | camello | kupranugaris | | sutikti:camel
+el | perro | šuo | | prijaukintas:wolf
+el | lobo | vilkas | | sutikti:wolf
+el | gato | katė | | sutikti:cat, sutikti:ocelot
+el | zorro | lapė | | sutikti:fox
+el | oso | lokys | | sutikti:polar_bear, sutikti:panda
+el | loro | papūga | papagayo | sutikti:parrot
+la | cabra | ožka | | sutikti:goat
+la | rana | varlė | | sutikti:frog
+la | abeja | bitė | | sutikti:bee
+el | delfín | delfinas | | sutikti:dolphin
+el | murciélago | šikšnosparnis | | sutikti:bat
+la | persona | žmogus | | sutikti:villager, sutikti:wandering_trader
+
+# --- Priešai ---
+el | zombi | zombis | zombie | priesas:zombie, priesas:husk, priesas:drowned, priesas:zombie_villager
+el | esqueleto | skeletas | | priesas:skeleton, priesas:stray, priesas:bogged, priesas:wither_skeleton
+la | araña | voras | | priesas:spider, priesas:cave_spider
+la | bruja | ragana | | priesas:witch
+el | monstruo | pabaisa | | priesas:creeper
+el | gigante | milžinas | | priesas:enderman
+el | fantasma | vaiduoklis | | priesas:phantom, priesas:ghast
+el | ladrón | vagis, plėšikas | | priesas:pillager, priesas:vindicator
+el | insecto | vabzdys | bicho | priesas:silverfish, priesas:endermite
+
+# --- Maistas ---
+la | manzana | obuolys | | laikyti:apple, laikyti:golden_apple
+el | pan | duona | | laikyti:bread
+la | carne | mėsa | | laikyti:beef, laikyti:cooked_beef, laikyti:porkchop, laikyti:cooked_porkchop, laikyti:mutton, laikyti:cooked_mutton
+el | pollo | vištiena | | laikyti:chicken, laikyti:cooked_chicken
+el | pescado | žuvis (maistas) | | laikyti:cod, laikyti:cooked_cod, laikyti:salmon, laikyti:cooked_salmon
+la | leche | pienas | | laikyti:milk_bucket
+el | huevo | kiaušinis | | laikyti:egg
+la | tarta | tortas | pastel | laikyti:cake, matyti:cake
+la | galleta | sausainis | | laikyti:cookie
+la | sopa | sriuba | | laikyti:mushroom_stew, laikyti:beetroot_soup, laikyti:rabbit_stew
+la | miel | medus | | laikyti:honey_bottle
+el | azúcar | cukrus | | laikyti:sugar
+
+# --- Įrankiai ir daiktai ---
+la | espada | kardas | | laikyti:#swords
+el | pico | kirtiklis | | laikyti:#pickaxes
+la | pala | kastuvas | | laikyti:#shovels
+el (f) | hacha | kirvis | | laikyti:#axes
+el | arco | lankas | | laikyti:bow
+la | flecha | strėlė | | laikyti:arrow
+el | escudo | skydas | | laikyti:shield
+las | tijeras | žirklės | tijera | laikyti:shears
+el | casco | šalmas | | laikyti:#head_armor
+los | pantalones | kelnės | pantalón | laikyti:#leg_armor
+las | botas | batai | bota | laikyti:#foot_armor
+el | reloj | laikrodis | | laikyti:clock
+el | mapa | žemėlapis | | laikyti:map, laikyti:filled_map
+el | libro | knyga | | laikyti:book, laikyti:writable_book, laikyti:written_book
+el | papel | popierius | | laikyti:paper
+el | cubo | kibiras | balde | laikyti:bucket, laikyti:water_bucket
+la | botella | butelis | | laikyti:glass_bottle
+el | palo | pagalys | | laikyti:stick
+la | cuerda | virvė | | laikyti:lead
+el | hilo | siūlas | | laikyti:string
+la | pluma | plunksna | | laikyti:feather
+el | hueso | kaulas | | laikyti:bone
+el | barco | laivas | barca, bote | laikyti:#boats
