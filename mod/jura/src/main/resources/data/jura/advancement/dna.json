@@ -1,0 +1,53 @@
+{
+ "parent": "jura:fossil",
+ "criteria": {
+  "has_0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "jura:triceratops_dna"
+     }
+    ]
+   }
+  },
+  "has_1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "jura:velociraptor_dna"
+     }
+    ]
+   }
+  },
+  "has_2": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "jura:tyrannosaurus_dna"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.jura.dna.title"
+  },
+  "description": {
+   "translate": "advancements.jura.dna.description"
+  },
+  "icon": {
+   "id": "jura:velociraptor_dna"
+  }
+ },
+ "requirements": [
+  [
+   "has_0",
+   "has_1",
+   "has_2"
+  ]
+ ]
+}

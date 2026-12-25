@@ -1,0 +1,31 @@
+{
+ "parent": "jura:root",
+ "criteria": {
+  "has_0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "jura:steel_fence"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.jura.fence.title"
+  },
+  "description": {
+   "translate": "advancements.jura.fence.description"
+  },
+  "icon": {
+   "id": "jura:steel_fence"
+  }
+ },
+ "requirements": [
+  [
+   "has_0"
+  ]
+ ]
+}

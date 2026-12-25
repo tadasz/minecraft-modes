@@ -1,0 +1,14 @@
+{
+ "values": [
+  "minecraft:wheat",
+  "minecraft:carrot",
+  "minecraft:potato",
+  "minecraft:beetroot",
+  "minecraft:apple",
+  "minecraft:melon_slice",
+  "minecraft:sweet_berries",
+  "minecraft:hay_block",
+  "#minecraft:leaves",
+  "#minecraft:saplings"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "criteria": {
+  "tick": {
+   "trigger": "minecraft:tick"
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.jura.root.title"
+  },
+  "description": {
+   "translate": "advancements.jura.root.description"
+  },
+  "icon": {
+   "id": "jura:fossil"
+  },
+  "background": "minecraft:gui/advancements/backgrounds/stone",
+  "show_toast": false,
+  "announce_to_chat": false
+ },
+ "requirements": [
+  [
+   "tick"
+  ]
+ ]
+}

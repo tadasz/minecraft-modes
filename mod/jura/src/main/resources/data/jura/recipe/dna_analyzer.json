@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "G": "minecraft:glass",
+  "R": "minecraft:redstone",
+  "Q": "minecraft:copper_ingot"
+ },
+ "pattern": [
+  "IGI",
+  "RQR",
+  "III"
+ ],
+ "result": {
+  "id": "jura:dna_analyzer",
+  "count": 1
+ }
+}

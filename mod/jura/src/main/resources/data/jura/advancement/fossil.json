@@ -1,0 +1,31 @@
+{
+ "parent": "jura:root",
+ "criteria": {
+  "has_0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "jura:fossil"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.jura.fossil.title"
+  },
+  "description": {
+   "translate": "advancements.jura.fossil.description"
+  },
+  "icon": {
+   "id": "jura:fossil"
+  }
+ },
+ "requirements": [
+  [
+   "has_0"
+  ]
+ ]
+}

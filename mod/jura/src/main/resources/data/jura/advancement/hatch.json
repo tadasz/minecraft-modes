@@ -1,0 +1,59 @@
+{
+ "parent": "jura:dna",
+ "criteria": {
+  "triceratops": {
+   "trigger": "minecraft:summoned_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "jura:triceratops"
+     }
+    }
+   }
+  },
+  "velociraptor": {
+   "trigger": "minecraft:summoned_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "jura:velociraptor"
+     }
+    }
+   }
+  },
+  "tyrannosaurus": {
+   "trigger": "minecraft:summoned_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "jura:tyrannosaurus"
+     }
+    }
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.jura.hatch.title"
+  },
+  "description": {
+   "translate": "advancements.jura.hatch.description"
+  },
+  "icon": {
+   "id": "minecraft:egg"
+  }
+ },
+ "requirements": [
+  [
+   "triceratops",
+   "velociraptor",
+   "tyrannosaurus"
+  ]
+ ]
+}

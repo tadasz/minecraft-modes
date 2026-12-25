@@ -11,12 +11,16 @@
 	"entrypoints": {
 		"main": [
 			"lt.musumod.jura.JuraMod"
+		],
+		"client": [
+			"lt.musumod.jura.client.JuraClient"
 		]
 	},
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",
 		"java": ">=25",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"geckolib": ">=5.5.7"
 	}
 }

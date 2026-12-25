@@ -7,6 +7,9 @@
 	"entrypoints": {
 		"fabric-gametest": [
 			"lt.musumod.jura.test.JuraGameTest"
+		],
+		"fabric-client-gametest": [
+			"lt.musumod.jura.test.JuraClientCheck"
 		]
 	},
 	"depends": {

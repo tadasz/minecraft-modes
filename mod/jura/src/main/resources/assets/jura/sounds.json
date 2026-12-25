@@ -1,0 +1,20 @@
+{
+ "tyrannosaurus_roar": {
+  "subtitle": "subtitles.jura.tyrannosaurus_roar",
+  "sounds": [
+   "jura:tyrannosaurus_roar"
+  ]
+ },
+ "velociraptor_call": {
+  "subtitle": "subtitles.jura.velociraptor_call",
+  "sounds": [
+   "jura:velociraptor_call"
+  ]
+ },
+ "triceratops_call": {
+  "subtitle": "subtitles.jura.triceratops_call",
+  "sounds": [
+   "jura:triceratops_call"
+  ]
+ }
+}

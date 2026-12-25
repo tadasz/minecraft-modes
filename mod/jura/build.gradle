@@ -1,1 +1,30 @@
 // Tik "jura" rezimo papildomos priklausomybes. Bendri nustatymai: mod/build.gradle
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = 'GeckoLib'
+				url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+			}
+		}
+		filter { includeGroup 'com.geckolib' }
+	}
+}
+
+dependencies {
+	// Dinozauru modeliai ir animacijos (MIT). Ta pati versija turi buti server-mods.txt
+	implementation "com.geckolib:geckolib-fabric-26.3:5.5.7"
+}
+
+// Modeliu apziura tikrame kliente: scripts/gradle.sh :jura:runClientCheck -x downloadAssets
+// Atidaro langa, padaro nuotraukas i mod/jura/build/run/clientCheck/screenshots ir uzsidaro. Nepriklauso :jura:build.
+loom {
+	runs {
+		clientCheck {
+			client()
+			source sourceSets.gametest
+			property 'fabric.client.gametest'
+			runDir 'build/run/clientCheck'
+		}
+	}
+}

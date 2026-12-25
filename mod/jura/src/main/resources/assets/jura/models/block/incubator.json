@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/orientable",
+ "textures": {
+  "front": "jura:block/incubator_front",
+  "side": "jura:block/machine_side",
+  "top": "jura:block/machine_top"
+ }
+}
